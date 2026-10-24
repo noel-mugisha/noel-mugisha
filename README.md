@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Noel Mugisha</h1>  
 <p align="center">   
   <a href="https://git.io/typing-svg">     
-    <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&pause=2000&color=00BFFF&center=true&vCenter=true&width=650&lines=Fullstack+%3E+Backend+Developer;Open-Source+%26+Enthusiast" alt="Typing Animation" />   
+    <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&pause=2000&color=00BFFF&center=true&vCenter=true&width=650&lines=Fullstack+%3E+Backend+Developer;Open-Source+Enthusiast" alt="Typing Animation" />   
   </a> 
 </p>    
 
