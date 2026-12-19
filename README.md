@@ -10,7 +10,7 @@
 ## 👨‍💻 About Me  
 - Open source enthusiast & **GSoC'26** contributor @ **OpenELIS-Global**
 - Passionate about building **scalable backend systems** and **full-stack applications**  
-- Experienced in **Java**, **Spring**, **Node.js**, **NestJS**, and **Laravel**  
+- Experienced in **Java**, **Spring**, **Fast-Api & Django**, **NestJS**, and **Laravel**  
 
 ---
 
